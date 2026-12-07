@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Kereta Cihuy">
+<defs>
+    <linearGradient id="kc-g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#7c3aed"/><stop offset=".55" stop-color="#4f46e5"/><stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="kc-t" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+</defs>
+<g transform="translate(0 0) scale(1.0)">
+    <rect width="64" height="64" rx="18" fill="url(#kc-g)"/>
+    <path d="M10 50 Q32 44 54 50" stroke="#fff" stroke-opacity=".22" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- badan kereta tampak depan -->
+    <path d="M19 45V27C19 17.5 25 11 32 11S45 17.5 45 27V45Q45 49 41 49H23Q19 49 19 45Z" fill="#fff"/>
+    <!-- kaca depan -->
+    <path d="M23.5 27.5C23.5 20.5 27.2 16 32 16S40.5 20.5 40.5 27.5V30.5Q40.5 32 39 32H25Q23.5 32 23.5 30.5Z" fill="#312e81"/>
+    <path d="M27 20.5Q29.5 18.2 33 18.4" stroke="#a5b4fc" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <!-- lampu & senyum "cihuy" -->
+    <circle cx="25.8" cy="39" r="2.6" fill="#fbbf24"/>
+    <circle cx="38.2" cy="39" r="2.6" fill="#fbbf24"/>
+    <path d="M28.6 41.2Q32 44.6 35.4 41.2" stroke="#6d28d9" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <!-- roda & rel -->
+    <path d="M24 49L20.5 55M40 49L43.5 55M16 55H48" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- kilau -->
+    <path d="M50.5 9.5L51.8 13.2L55.5 14.5L51.8 15.8L50.5 19.5L49.2 15.8L45.5 14.5L49.2 13.2Z" fill="#fff"/>
+    <circle cx="13.5" cy="15.5" r="1.6" fill="#fff" fill-opacity=".7"/>
+</g>
+</svg>
